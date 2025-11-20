@@ -1,0 +1,42 @@
+# Exclude dependencies and local files
+node_modules
+.git
+.gitignore
+.easignore
+.vscode
+.idea
+npm-debug.log
+yarn-error.log
+yarn-debug.log
+# Exclude local build artifacts
+android
+ios
+build
+dist
+.gradle
+# Exclude local keystores and credentials
+*.jks
+*.keystore
+credentials.json
+# Exclude OS-specific and cloud-sync garbage
+Thumbs.db
+.DS_Store
+desktop.ini
+*.lnk
+*.lnk.target
+# Exclude Expo local state (can contain locked files)
+.expo
+.expo/**
+# OneDrive/Dropbox folders
+**/OneDrive/**
+**/Dropbox/**
+# Exclude huge asset folders you don't want uploaded (edit as needed)
+# assets/large-media/
+# If you have other large folders, add them here
+
+# Keep package.json, app.json, eas.json and source code
+!package.json
+!app.json
+!eas.json
+!src/**
+!assets/**
